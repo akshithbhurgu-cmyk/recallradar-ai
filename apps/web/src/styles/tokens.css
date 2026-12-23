@@ -1,0 +1,19 @@
+:root {
+  --color-canvas: #f5f7fa;
+  --color-surface: #ffffff;
+  --color-text: #101828;
+  --color-muted: #475467;
+  --color-border: #d0d5dd;
+  --color-accent: #2f6b92;
+  --color-accent-strong: #1f5579;
+  --color-accent-soft: #eaf2f8;
+  --color-success: #17663a;
+  --color-warning: #8a4b08;
+  --color-danger: #a2251b;
+  --color-ink: #13231d;
+  --font-sans: Arial, Helvetica, sans-serif;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --shadow-panel: 0 1px 3px rgb(15 27 45 / 8%);
+  --shadow-command: 0 1px 3px rgb(15 27 45 / 8%);
+}

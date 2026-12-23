@@ -1,0 +1,8 @@
+packages:
+  - apps/web
+
+allowBuilds:
+  "@tailwindcss/oxide": true
+  esbuild: true
+  sharp: true
+  unrs-resolver: true

@@ -1,0 +1,16 @@
+{
+  "name": "recall-radar-india",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@11.19.0",
+  "engines": {
+    "node": ">=25.0.0 <26.0.0",
+    "pnpm": ">=11.0.0 <12.0.0"
+  },
+  "scripts": {
+    "build": "pnpm --filter @recall-radar/web build",
+    "lint": "pnpm --filter @recall-radar/web lint",
+    "test": "pnpm --filter @recall-radar/web test",
+    "typecheck": "pnpm --filter @recall-radar/web typecheck"
+  }
+}

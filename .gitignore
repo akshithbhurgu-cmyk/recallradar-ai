@@ -1,0 +1,38 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# JavaScript
+node_modules/
+.next/
+coverage/
+
+# Python
+.venv/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.py[cod]
+
+# Local services and editor files
+.data/
+.DS_Store
+.idea/
+.vscode/
+
+# Generated and private local project artifacts
+.pnpm-store/
+.phase8-deck-build/
+.coverage
+*.tsbuildinfo
+backups/
+deliverables/
+sites/
+*.backup
+*.dump
+*.sqlite*
+*.pem
+*.key

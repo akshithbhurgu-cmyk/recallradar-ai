@@ -1,0 +1,8 @@
+{
+  "requests": 20,
+  "successful": 20,
+  "failed": 0,
+  "median_ms": 35.24,
+  "p95_ms": 56.75,
+  "max_ms": 56.75
+}

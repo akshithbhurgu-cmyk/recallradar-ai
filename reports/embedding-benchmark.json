@@ -1,0 +1,42 @@
+{
+  "dataset_hash": "919a796ed2dde164f3c118330d14fc0bd0208a5c3c6687f4323e345e2f648e48",
+  "generated_at": "2026-10-13T15:26:48.859864+00:00",
+  "model": "embedding-comparison",
+  "model_digest": null,
+  "not_verified": [
+    "No pgvector migration was performed; production SOP vectors remain 384 dimensions pending user approval."
+  ],
+  "observed": {
+    "ollama/bge-m3": {
+      "hits": 10,
+      "total": 10,
+      "value": 1.0
+    },
+    "ollama/bge-m3:dimension": {
+      "value": 1024
+    },
+    "ollama/bge-m3:recall_at_1": {
+      "hits": 10,
+      "total": 10,
+      "value": 1.0
+    },
+    "ollama/nomic-embed-text": {
+      "hits": 10,
+      "total": 10,
+      "value": 1.0
+    },
+    "ollama/nomic-embed-text:dimension": {
+      "value": 768
+    },
+    "ollama/nomic-embed-text:recall_at_1": {
+      "hits": 10,
+      "total": 10,
+      "value": 1.0
+    }
+  },
+  "prompt_versions": {
+    "embedding_benchmark": "phase7-v1"
+  },
+  "synthetic_data": true,
+  "threshold_commit_hash": null
+}

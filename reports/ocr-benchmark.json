@@ -1,0 +1,20 @@
+{
+  "dataset_hash": "f6f1fa22ae9991ca8fabc948f17b943595cb6cb0519d76ce8fff3b422767ed55",
+  "generated_at": "2026-10-13T15:27:55.523484+00:00",
+  "model": "ocr-provider-unselected",
+  "model_digest": null,
+  "not_verified": [
+    "Missing docs/ocr_samples/labels.csv.",
+    "Missing OCR image samples in docs/ocr_samples/."
+  ],
+  "observed": {
+    "ocr_samples": {
+      "count": 0
+    }
+  },
+  "prompt_versions": {
+    "ocr_benchmark": "phase7-v1"
+  },
+  "synthetic_data": true,
+  "threshold_commit_hash": null
+}
